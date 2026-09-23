@@ -1,1 +1,1 @@
-Public-safe wiki marker alpha. This wiki commit must not select source checkout.
+Public-safe wiki marker beta. The wiki commit is distinct from the switched source default.
